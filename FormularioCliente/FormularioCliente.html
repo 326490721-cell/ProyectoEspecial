@@ -36,8 +36,8 @@
     <form class="proveedores-form" id="cliente-form">
       <div class="proveedores-fields">
         <div class="proveedores-field">
-          <label for="numero-factura">No. de factura</label>
-          <input id="numero-factura" name="numero-factura" type="text" maxlength="30" placeholder="Ej. FAC-2026-001" autocomplete="off" required>
+          <label for="numero-factura">NoDeFactura</label>
+          <input id="numero-factura" name="numero_factura" type="text" maxlength="30" placeholder="Ej. FAC-2026-001" autocomplete="off" required>
         </div>
 
         <div class="proveedores-field">
@@ -47,29 +47,29 @@
         </div>
 
         <div class="proveedores-field proveedores-field--wide">
-          <label for="folio">Folio fiscal</label>
-          <input id="folio" name="folio" type="text" maxlength="36" pattern="[A-Fa-f0-9]{8}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{12}" placeholder="123e4567-e89b-12d3-a456-426614174000" title="Escribe el folio fiscal en formato UUID." autocomplete="off" required>
+          <label for="folio">FolioFiscal</label>
+          <input id="folio" name="folio_fiscal" type="text" maxlength="36" pattern="[A-Fa-f0-9]{8}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{12}" placeholder="123e4567-e89b-12d3-a456-426614174000" title="Escribe el folio fiscal en formato UUID." autocomplete="off" required>
         </div>
 
         <div class="proveedores-field">
-          <label for="nombre">Nombre completo</label>
-          <input id="nombre" name="nombre" type="text" maxlength="150" placeholder="Ej. Ana Pérez López" autocomplete="name" required>
+          <label for="nombre">NombreCompleto</label>
+          <input id="nombre" name="nombre_cliente" type="text" maxlength="150" placeholder="Ej. Ana Pérez López" autocomplete="name" required>
         </div>
 
         <div class="proveedores-field">
           <label for="rfc">RFC</label>
-          <input id="rfc" name="rfc" type="text" maxlength="13" pattern="[A-Za-zÑñ&]{3,4}[0-9]{6}[A-Za-z0-9]{3}" placeholder="ABCD123456EF7" title="Escribe un RFC válido de 12 o 13 caracteres." autocomplete="off" required>
+          <input id="rfc" name="rfc_cliente" type="text" maxlength="13" pattern="[A-Za-zÑñ&]{3,4}[0-9]{6}[A-Za-z0-9]{3}" placeholder="ABCD123456EF7" title="Escribe un RFC válido de 12 o 13 caracteres." autocomplete="off" required>
         </div>
 
         <div class="proveedores-field">
-          <label for="hora-cita">Hora de la cita</label>
-          <input id="hora-cita" name="hora-cita" type="time" aria-describedby="hora-formato" required>
+          <label for="hora-cita">HoraCita</label>
+          <input id="hora-cita" name="hora_cita" type="time" aria-describedby="hora-formato" required>
           <small class="form-format-hint" id="hora-formato">Formato de hora indicado por el navegador</small>
         </div>
 
         <div class="proveedores-field">
-          <label for="cantidad-horas">Cantidad de horas</label>
-          <input id="cantidad-horas" name="cantidad-horas" type="number" min="1" step="1" placeholder="Ej. 2" required>
+          <label for="cantidad-horas">CantidadHoras</label>
+          <input id="cantidad-horas" name="cantidad_horas" type="number" min="1" step="1" placeholder="Ej. 2" required>
         </div>
 
         <div class="proveedores-field">

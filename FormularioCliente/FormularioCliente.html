@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FrikSix Arcade - Formulario de cliente</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/proveedores.css">
+  <link rel="stylesheet" href="formulario-cliente.css">
+</head>
+
+<body class="login-page">
+  <header class="bar">
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+      <span class="menu-icon" aria-hidden="true"></span>
+    </button>
+    <a class="brand" href="../index.html">FrikSix Arcade</a>
+    <nav class="menu-panel" id="main-menu" aria-label="Menú principal" hidden>
+      <a href="../index.html">Inicio</a>
+      <a href="../catalogo.html">Catálogo</a>
+      <a href="../logIn.html">Iniciar sesión</a>
+    </nav>
+    <div class="image-frame">
+      <img src="../assets/logos/ENP_UNAM.png" alt="Escudos de la UNAM y la ENP">
+    </div>
+    <div class="image-frame image-frame--local">
+      <img src="../assets/logos/Friksix Arcade.jpeg" alt="Logotipo de FrikSix Arcade">
+    </div>
+  </header>
+
+  <main class="contenedor proveedores-card">
+    <h1>Formulario de cliente</h1>
+    <p class="proveedores-intro">Completa tus datos para revisar la solicitud de cita. La información no se guarda ni se envía.</p>
+
+    <form class="proveedores-form" id="cliente-form">
+      <div class="proveedores-fields">
+        <div class="proveedores-field">
+          <label for="numero-factura">No. de factura</label>
+          <input id="numero-factura" name="numero-factura" type="text" maxlength="30" autocomplete="off" required>
+        </div>
+
+        <div class="proveedores-field">
+          <label for="fecha">Fecha</label>
+          <input id="fecha" name="fecha" type="date" required>
+        </div>
+
+        <div class="proveedores-field proveedores-field--wide">
+          <label for="folio">Folio fiscal</label>
+          <input id="folio" name="folio" type="text" maxlength="36" pattern="[A-Fa-f0-9]{8}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{12}" title="Escribe el folio fiscal en formato UUID." autocomplete="off" required>
+        </div>
+
+        <div class="proveedores-field">
+          <label for="nombre">Nombre completo</label>
+          <input id="nombre" name="nombre" type="text" maxlength="150" autocomplete="name" required>
+        </div>
+
+        <div class="proveedores-field">
+          <label for="rfc">RFC</label>
+          <input id="rfc" name="rfc" type="text" maxlength="13" pattern="[A-Za-zÑñ&]{3,4}[0-9]{6}[A-Za-z0-9]{3}" title="Escribe un RFC válido de 12 o 13 caracteres." autocomplete="off" required>
+        </div>
+
+        <div class="proveedores-field">
+          <label for="hora-cita">Hora de la cita</label>
+          <input id="hora-cita" name="hora-cita" type="time" required>
+        </div>
+
+        <div class="proveedores-field">
+          <label for="cantidad-horas">Cantidad de horas</label>
+          <input id="cantidad-horas" name="cantidad-horas" type="number" min="1" step="1" required>
+        </div>
+
+        <div class="proveedores-field">
+          <label for="consola">Consola</label>
+          <input id="consola" name="consola" type="text" maxlength="100" readonly required>
+        </div>
+
+        <div class="proveedores-field">
+          <label for="juego">Juego</label>
+          <input id="juego" name="juego" type="text" maxlength="150" readonly required>
+        </div>
+      </div>
+
+      <p class="proveedores-message" id="cliente-message" role="status" hidden></p>
+
+      <div class="proveedores-actions">
+        <button class="proveedores-submit" type="submit">Revisar datos</button>
+        <button class="proveedores-reset" type="reset">Limpiar formulario</button>
+      </div>
+    </form>
+    <a class="proveedores-back" href="../catalogo.html">Volver al catálogo</a>
+  </main>
+
+  <script src="../scripts/Menu.js" defer></script>
+  <script src="formulario-cliente.js" defer></script>
+</body>
+
+</html>

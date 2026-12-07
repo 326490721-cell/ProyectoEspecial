@@ -1,0 +1,4 @@
+.proveedores-field input[readonly] {
+    border-color: rgba(255, 238, 0, 0.55);
+    background: rgba(0, 0, 0, 0.35);
+}

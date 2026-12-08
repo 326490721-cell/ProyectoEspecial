@@ -38,6 +38,7 @@
 }
 
 .proveedores-field input,
+.proveedores-field select,
 .proveedores-field textarea {
     width: 100%;
     min-height: 2.75rem;
@@ -47,6 +48,10 @@
     background: rgb(35, 33, 42);
     color: white;
     font: inherit;
+}
+
+.proveedores-field select {
+    color-scheme: dark;
 }
 
 .proveedores-field input[type="number"] {
@@ -60,6 +65,7 @@
 }
 
 .proveedores-field input:focus-visible,
+.proveedores-field select:focus-visible,
 .proveedores-field textarea:focus-visible {
     border-color: rgb(255, 238, 0);
     outline: 2px solid rgb(255, 238, 0);

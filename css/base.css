@@ -22,7 +22,11 @@ body {
 /* Define el fondo, la tipografía y los colores generales de la página. */
 body {
     min-height: 100vh;
-    background-color: rgb(47, 45, 56);
+    background-color: rgb(0, 0, 0);
+    background-image: url("../assets/BackGround.gif");
+    background-position: center top;
+    background-repeat: repeat;
+    background-attachment: scroll;
     font-family: "Pixeled", sans-serif;
     font-size: clamp(0.75rem, 1.1vw, 0.95rem);
     letter-spacing: 0;
@@ -30,12 +34,4 @@ body {
     align-items: center;
     justify-content: center;
     color: white;
-}
-
-.login-page {
-    background-color: rgb(0, 0, 0);
-    background-image: url("../assets/BackGround.gif");
-    background-position: center top;
-    background-repeat: repeat;
-    background-attachment: scroll;
 }

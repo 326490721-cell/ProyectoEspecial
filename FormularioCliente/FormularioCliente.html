@@ -68,18 +68,22 @@
         </div>
 
         <div class="proveedores-field">
-          <label for="cantidad-horas">CantidadHoras</label>
-          <input id="cantidad-horas" name="cantidad_horas" type="number" min="1" step="1" placeholder="Ej. 2" required>
+          <label for="cantidad">Cantidad de horas</label>
+          <input id="cantidad" name="cantidad_horas" type="number" min="1" step="1" placeholder="Ej. 2" required>
         </div>
 
         <div class="proveedores-field">
           <label for="consola">Consola</label>
-          <input id="consola" name="consola" type="text" maxlength="100" placeholder="Se selecciona desde el catálogo" readonly required>
+          <select id="consola" name="consola" required>
+            <option value="">Selecciona una consola</option>
+          </select>
         </div>
 
         <div class="proveedores-field">
           <label for="juego">Juego</label>
-          <input id="juego" name="juego" type="text" maxlength="150" placeholder="Se selecciona desde el catálogo" readonly required>
+          <select id="juego" name="juego" required disabled>
+            <option value="">Primero selecciona una consola</option>
+          </select>
         </div>
       </div>
 
